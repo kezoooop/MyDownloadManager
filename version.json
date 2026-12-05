@@ -1,6 +1,6 @@
 {
   "latest_version": "6.2",
-  "download_url": "https://github.com/kezoooop/MyDownloadManager/releases/download/V6.1/MDM.Setup.V6.1.exe",
+  "download_url": "https://github.com/kezoooop/MyDownloadManager/releases/download/V6.2/MDM.Setup.V6.2.exe",
   "release_notes": {
     "ar": "- ثيم فاتح وغامق لكل النوافذ بضغطة واحدة\n- أشرطة تقدم ثلاثية الأبعاد بلون لكل حالة (أزرق، أحمر، أخضر)\n- تبويب جديد (غير المكتملة) مع استئناف الكل وإعادة المحاولة للفاشلة\n- نافذة (اكتمل التحميل) بأسلوب IDM مع سحب الملف إلى أي مجلد\n- نافذة (التحميلات الجارية) بأزرار إيقاف واستئناف وإلغاء ملونة وتفتح من أيقونة شريط المهام\n- تثبيت إضافة المتصفح بضغطة واحدة مع زر الدليل الكامل",
     "en": "- Light and Dark theme for every window, switch in one click\n- 3D progress bars with a color for each state (blue, red, green)\n- New Unfinished tab with Resume All and Retry Failed\n- IDM-style 'Download complete' box with drag the file out to any folder\n- 'Downloads in progress' window with colored Pause / Resume / Cancel, opens from the tray icon\n- One-click browser extension install with a full guide button"
